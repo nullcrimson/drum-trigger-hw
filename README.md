@@ -54,8 +54,6 @@ hardware/                         KiCad project (open drum-trigger-module.kicad_
 docs/
   images/                         renders, layer plots, schematic sheets
   schematic.pdf, pcb-layers.pdf
-tools/
-  build_review.py                 regenerates docs/ from hardware/
 ```
 
 ## Working with the project
@@ -66,8 +64,8 @@ tools/
   [hardware/3dmodels/README.md](hardware/3dmodels/README.md).
 - **Design rules:** `hardware/drum-trigger-module.kicad_dru` holds the custom rules (net classes,
   JLCPCB 4-layer limits).
-- **Regenerate the images and PDFs:** `pip install pymupdf`, then `python tools/build_review.py`
-  from the repo root (set `KICAD_BIN` if KiCad is not in `C:\Program Files\KiCad\10.0\bin`).
+- **Images and PDFs in `docs/`** are plotted with `kicad-cli` from the project (layer plots with
+  part values hidden on the fab layer, so only reference designators show).
 
 ## Manufacturing notes
 
