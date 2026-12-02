@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "drum-trigger-module")(type "KiCad")(uri "${KIPRJMOD}/drum-trigger-module.pretty")(options "")(descr "Project footprints with 3D models"))
+)

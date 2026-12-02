@@ -1,0 +1,27 @@
+(footprint "Enclosure_Hammond_1590BB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "3D-view placeholder for the Hammond 1590BB enclosure (no pads, board only, not in BOM or position files). Place the origin at the board centre (150, 100). The model is Hammond_1590BB.step re-exported with FreeCAD and pre-transformed: open side and lid toward the PCB bottom, floor above the components, PCB top 7.6 mm inside the opening (6 mm lid standoffs)")
+	(tags "enclosure Hammond 1590BB 3D placeholder")
+	(property "Reference" "ENC1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Value" "Hammond_1590BB"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(attr smd board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(model "${KIPRJMOD}/3dmodels/Enclosure_Hammond_1590BB.step"
+		(opacity 0.4)
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

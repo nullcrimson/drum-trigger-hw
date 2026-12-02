@@ -1,0 +1,1614 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "856b95d7-4621-49ff-9acf-6268e5db049b")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 182.88 91.44) (xy 193.04 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0536eed6-263c-447a-a68a-22ae16c99ec7")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 151.13 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0546926a-1dd4-49e6-a858-863c58f26c90")
+	)
+	(wire
+		(pts
+			(xy 182.88 73.66) (xy 193.04 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cba9b16-b68c-4a97-baa3-e252970a74ab")
+	)
+	(wire
+		(pts
+			(xy 95.25 82.55) (xy 95.25 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2152ed04-c10d-43d5-b296-7e4053f9b71d")
+	)
+	(wire
+		(pts
+			(xy 81.28 76.2) (xy 114.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2493dad0-a74f-4364-a586-0e055359c9e9")
+	)
+	(wire
+		(pts
+			(xy 139.7 107.95) (xy 151.13 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26c7e948-4837-489f-8889-f6e318e538a3")
+	)
+	(wire
+		(pts
+			(xy 106.68 83.82) (xy 114.3 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4889227d-f1ce-4d7a-9027-11554121f91d")
+	)
+	(wire
+		(pts
+			(xy 81.28 101.6) (xy 95.25 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dd8f5ee-99a6-467e-92bd-55bd19268ee2")
+	)
+	(wire
+		(pts
+			(xy 139.7 113.03) (xy 151.13 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50955578-6f41-4047-a2d5-0cc4e7d16a93")
+	)
+	(wire
+		(pts
+			(xy 95.25 90.17) (xy 151.13 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56396ed6-3c01-4c09-878a-01bb263fb3e9")
+	)
+	(wire
+		(pts
+			(xy 182.88 64.77) (xy 193.04 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64612fc7-bf34-41d6-8356-06ea98aa489b")
+	)
+	(wire
+		(pts
+			(xy 106.68 97.79) (xy 106.68 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cdb86e0-3c82-4080-81d3-9f2146dc8307")
+	)
+	(wire
+		(pts
+			(xy 139.7 78.74) (xy 151.13 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70c5ca03-1302-44f4-845a-2932d6b5181d")
+	)
+	(wire
+		(pts
+			(xy 104.14 81.28) (xy 114.3 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77a95fe9-0e80-42df-be1e-e57c258e55c3")
+	)
+	(wire
+		(pts
+			(xy 95.25 92.71) (xy 151.13 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8805272c-8b4c-48b1-b786-5e54672c9d1d")
+	)
+	(wire
+		(pts
+			(xy 139.7 83.82) (xy 151.13 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c8e7a1-0e47-41be-82aa-5575e739032a")
+	)
+	(wire
+		(pts
+			(xy 139.7 110.49) (xy 151.13 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bf04a88-08f4-46bf-95c5-8f98b11287bc")
+	)
+	(wire
+		(pts
+			(xy 81.28 78.74) (xy 114.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d13ea50-9708-4088-8934-7c6e5c5655a0")
+	)
+	(wire
+		(pts
+			(xy 182.88 93.98) (xy 193.04 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eac1b86-a8e8-473c-98b8-56751df47e41")
+	)
+	(wire
+		(pts
+			(xy 81.28 95.25) (xy 104.14 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "949d7f89-fcd9-4c3c-9411-aeb4ea252deb")
+	)
+	(wire
+		(pts
+			(xy 139.7 133.35) (xy 151.13 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9570fa5f-e3f6-4eda-a9c2-2317d4edce7e")
+	)
+	(wire
+		(pts
+			(xy 80.01 62.23) (xy 151.13 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "960de49e-721e-44a9-b64c-cca313b11535")
+	)
+	(wire
+		(pts
+			(xy 139.7 118.11) (xy 151.13 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7fd9607-9227-4caa-9f5f-f0fd4d75ed98")
+	)
+	(wire
+		(pts
+			(xy 81.28 97.79) (xy 106.68 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae36e78d-7d98-4be2-9a87-25ef22cb28db")
+	)
+	(wire
+		(pts
+			(xy 95.25 101.6) (xy 95.25 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d6b9a1-7ab6-41d2-8c73-aafdab8ade3f")
+	)
+	(wire
+		(pts
+			(xy 104.14 95.25) (xy 104.14 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcab3d65-c797-403a-8fcc-0132396de9b5")
+	)
+	(wire
+		(pts
+			(xy 182.88 59.69) (xy 193.04 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d25edae3-e17f-461f-8859-dc0597df559c")
+	)
+	(wire
+		(pts
+			(xy 80.01 59.69) (xy 151.13 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc58f285-42dd-41a1-a611-5140b284f951")
+	)
+	(wire
+		(pts
+			(xy 182.88 62.23) (xy 193.04 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddda8f6f-cf96-442c-8e69-35e011161dae")
+	)
+	(wire
+		(pts
+			(xy 139.7 128.27) (xy 151.13 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df010e76-ebf3-4287-b874-2b87cecaf663")
+	)
+	(wire
+		(pts
+			(xy 139.7 115.57) (xy 151.13 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06e6e99-fc52-44ff-960b-a02812959999")
+	)
+	(wire
+		(pts
+			(xy 81.28 82.55) (xy 95.25 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e12ca207-43cb-4a7e-b974-984fda1584c3")
+	)
+	(wire
+		(pts
+			(xy 139.7 125.73) (xy 151.13 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4c8914a-0bd4-4887-b1b2-6b4d845143cd")
+	)
+	(wire
+		(pts
+			(xy 139.7 81.28) (xy 151.13 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7787f06-d1b3-4462-b17a-3ea928ebf77e")
+	)
+	(wire
+		(pts
+			(xy 182.88 76.2) (xy 193.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec4d2ddd-3be7-4757-a8c6-25b500c22293")
+	)
+	(wire
+		(pts
+			(xy 139.7 130.81) (xy 151.13 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f93e0201-a91f-4323-9157-043a62950348")
+	)
+	(wire
+		(pts
+			(xy 139.7 76.2) (xy 151.13 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc11e6b3-9338-4838-bb05-1a88b4aab22c")
+	)
+	(wire
+		(pts
+			(xy 182.88 67.31) (xy 193.04 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe2e2754-24e0-48a0-a896-d4c3c4b72741")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 234.95 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f774287-4812-4cb1-b1bc-ab553315bced")
+		(property "Reference" "H2"
+			(at 237.49 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 237.49 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 234.95 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 213.36 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "838925a3-7a67-4044-bb37-039d604777c5")
+		(property "Reference" "H1"
+			(at 215.9 129.5399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 215.9 132.0799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 193.04 55.88)
+		(size 29.21 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "162d3231-98d7-410f-b788-97d0856d9c6a")
+		(property "Sheetname" "Audio"
+			(at 193.04 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 193.04 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2S_BCK" input
+			(at 193.04 59.69 180)
+			(uuid "9e531e0a-6971-47a3-979c-71450633b269")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_DOUT" input
+			(at 193.04 62.23 180)
+			(uuid "dd241138-6b06-4d5f-aa96-a01352680030")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_WS" input
+			(at 193.04 64.77 180)
+			(uuid "ca8f4bb7-edad-43f9-a7af-c1c104c07f3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_XSMT" input
+			(at 193.04 67.31 180)
+			(uuid "26092143-7e1c-470a-aa4a-fcde3a9b08b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_L" output
+			(at 193.04 73.66 180)
+			(uuid "f32c293a-334d-4244-92c1-3065c0450c24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JACK_R" output
+			(at 193.04 76.2 180)
+			(uuid "d96886e4-5b48-428b-bde8-6865a71c5ecb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 55.88)
+		(size 20.32 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1c360217-99f5-4d2d-b5f1-29d094be9f2d")
+		(property "Sheetname" "Power"
+			(at 59.69 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 59.69 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 80.01 62.23 0)
+			(uuid "6f687e7a-2ee5-4087-adfa-dd40949edb32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 80.01 59.69 0)
+			(uuid "0596c40f-a881-4ede-82d7-058cb88e2383")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 92.71)
+		(size 21.59 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "25fb297c-b444-45cd-99e7-9a76a6d77266")
+		(property "Sheetname" "Trigger Input 2"
+			(at 59.69 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "trigger_input.kicad_sch"
+			(at 59.69 104.7246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENV_A" output
+			(at 81.28 95.25 0)
+			(uuid "8bdd3066-c9a1-4eca-b793-50b171e162b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENV_B" output
+			(at 81.28 97.79 0)
+			(uuid "dd312d0e-96a2-4da4-9ee6-b3e62ee4a902")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW" output
+			(at 81.28 101.6 0)
+			(uuid "e7092caf-9444-46cd-9964-cf072a52aab6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 55.88)
+		(size 31.75 85.09)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b122a5a-15bf-4c3f-ad6d-5d1b4d0532a3")
+		(property "Sheetname" "MCU"
+			(at 151.13 55.1684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 151.13 141.5546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC_1" input
+			(at 151.13 76.2 180)
+			(uuid "4a4d7d3a-4b63-4306-af50-0292ab02f806")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_2" input
+			(at 151.13 78.74 180)
+			(uuid "6c3afb97-6124-4e07-bf5a-14ebdccc5dbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_3" input
+			(at 151.13 81.28 180)
+			(uuid "7ea3e835-4056-42cf-b911-5302856b1d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ADC_4" input
+			(at 151.13 83.82 180)
+			(uuid "fa7752b0-4721-46fb-9c06-9f8ce5bdb7c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2S_BCK" output
+			(at 182.88 59.69 0)
+			(uuid "05c8b38a-09d6-44b3-bcbb-5a32f915fbff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_DOUT" output
+			(at 182.88 62.23 0)
+			(uuid "57a89060-80f4-408a-bfda-81bc95c96d67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_WS" output
+			(at 182.88 64.77 0)
+			(uuid "8c268bf7-d509-4e21-9538-7c070a72a1c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2S_XSMT" output
+			(at 182.88 67.31 0)
+			(uuid "34152ac3-459b-40f5-b0d1-6685d46ddd37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JACK_L" input
+			(at 182.88 73.66 0)
+			(uuid "d90b8a93-a5c6-452e-b5f5-22b18df95c53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JACK_R" input
+			(at 182.88 76.2 0)
+			(uuid "26875f46-b2c0-41e6-83c0-c297a07e703c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIDI_RX" input
+			(at 182.88 91.44 0)
+			(uuid "af55e1a6-1d4c-49af-b667-362872fe7481")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIDI_TX" output
+			(at 182.88 93.98 0)
+			(uuid "16f71ef9-8c9f-422a-98c3-9663529927a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW_1" input
+			(at 151.13 90.17 180)
+			(uuid "069a0b94-406b-490d-bd53-06613b23346b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SW_2" input
+			(at 151.13 92.71 180)
+			(uuid "c2815c71-75b6-46be-a513-c809bc42f800")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 151.13 62.23 180)
+			(uuid "f67f1139-3bd4-40cb-95c9-203ecfd5259d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 151.13 59.69 180)
+			(uuid "9deda247-f27b-4ef0-aecb-47339d0b4068")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NOR_CLK" bidirectional
+			(at 151.13 133.35 180)
+			(uuid "62eb4e32-6e2c-4753-9667-1b8acd02d821")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NOR_CS" bidirectional
+			(at 151.13 130.81 180)
+			(uuid "72180f4f-c1f9-4e16-8c03-84f2269670c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NOR_MISO" bidirectional
+			(at 151.13 128.27 180)
+			(uuid "37c67277-fa64-435a-b7a1-07bc52f768d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NOR_MOSI" bidirectional
+			(at 151.13 125.73 180)
+			(uuid "bcff064d-c48f-47a2-ad6e-d0d70ec92587")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_CLK" bidirectional
+			(at 151.13 118.11 180)
+			(uuid "41caa780-19e7-45fb-a17c-e879e00115ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_CMD" bidirectional
+			(at 151.13 115.57 180)
+			(uuid "225d023d-17bc-489a-b0ac-3ecbd5422f1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_CS" bidirectional
+			(at 151.13 113.03 180)
+			(uuid "79533bea-0059-4f41-afe4-8e90ea79ed81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_DAT0" bidirectional
+			(at 151.13 110.49 180)
+			(uuid "d355597c-4df3-4d41-989d-ee151aa8209d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_DET" bidirectional
+			(at 151.13 107.95 180)
+			(uuid "c485c075-b717-48fd-b462-22b071dd2a28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_PWR_EN" bidirectional
+			(at 151.13 105.41 180)
+			(uuid "109a6b1c-1dce-494d-a22a-908359ac1129")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 193.04 86.36)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4bef1552-f529-4bd4-a494-03d15d309559")
+		(property "Sheetname" "MIDI"
+			(at 193.04 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "midi.kicad_sch"
+			(at 193.04 99.6446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "MIDI_RX" output
+			(at 193.04 91.44 180)
+			(uuid "f13a5e64-bb79-4514-a566-1ff3e2049f04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIDI_TX" input
+			(at 193.04 93.98 180)
+			(uuid "588cb250-abb3-4f05-8846-91becd6e290a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 73.66)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56890710-bb6d-43ec-9221-29e92393296e")
+		(property "Sheetname" "ADC Buffers"
+			(at 114.3 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_buffers.kicad_sch"
+			(at 114.3 86.9446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ADC_1" output
+			(at 139.7 76.2 0)
+			(uuid "1798469f-2942-4f46-bbd4-7a57ac6bcd55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_2" output
+			(at 139.7 78.74 0)
+			(uuid "2f4a982c-c175-44a2-9208-df750a00dce6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_3" output
+			(at 139.7 81.28 0)
+			(uuid "997e187c-4310-402c-965f-4ae782921a5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ADC_4" output
+			(at 139.7 83.82 0)
+			(uuid "81071d57-edb9-4f42-a8f0-12cffe04960b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENV_1" input
+			(at 114.3 76.2 180)
+			(uuid "8b1fe625-0a94-4473-89a3-8644442c18f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENV_2" input
+			(at 114.3 78.74 180)
+			(uuid "2113e87e-03cc-4966-81c1-33e68613aa7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENV_3" input
+			(at 114.3 81.28 180)
+			(uuid "498f69a3-6b96-4ffb-96f8-12ecc3eaba52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ENV_4" input
+			(at 114.3 83.82 180)
+			(uuid "aaf2de89-f5a8-44dd-93d2-648bb6a7e105")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 97.79)
+		(size 25.4 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "62ff5a1a-13a5-4d04-82a5-ec0ea9df66f7")
+		(property "Sheetname" "Storage"
+			(at 114.3 97.0784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage.kicad_sch"
+			(at 114.3 141.5546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "NOR_CLK" bidirectional
+			(at 139.7 133.35 0)
+			(uuid "64d545ba-7bb3-4023-b1ba-4b6a9c8cbc10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NOR_CS" bidirectional
+			(at 139.7 130.81 0)
+			(uuid "e86b0324-a6c3-40b1-96d8-b9e7ad674ea3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NOR_MISO" bidirectional
+			(at 139.7 128.27 0)
+			(uuid "9f3da611-c4f7-4875-8bb6-8dc352653836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NOR_MOSI" bidirectional
+			(at 139.7 125.73 0)
+			(uuid "d58a54f0-bafc-44e4-af69-ccac06900094")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_CLK" bidirectional
+			(at 139.7 118.11 0)
+			(uuid "215bcb74-0914-4d50-8687-52d87bbc8c1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_CMD" bidirectional
+			(at 139.7 115.57 0)
+			(uuid "9f66cfe5-d16d-4650-9139-5b533ad9bd4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_CS" bidirectional
+			(at 139.7 113.03 0)
+			(uuid "e0bd31e1-16b7-40e6-b2c8-44476b454af4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_DAT0" bidirectional
+			(at 139.7 110.49 0)
+			(uuid "0fa8064d-2f80-471a-9e43-0a673461f74e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_DET" bidirectional
+			(at 139.7 107.95 0)
+			(uuid "337e1ac1-2974-4344-9c8b-64982d83a51e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_PWR_EN" bidirectional
+			(at 139.7 105.41 0)
+			(uuid "302b8b62-c6cf-40af-9d30-801bc1b64ed3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 73.66)
+		(size 21.59 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d9f20073-a471-4240-a806-7e53bea1f90d")
+		(property "Sheetname" "Trigger Input 1"
+			(at 59.69 72.9484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "trigger_input.kicad_sch"
+			(at 59.69 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ENV_A" output
+			(at 81.28 76.2 0)
+			(uuid "25fe77f3-d680-4b6d-b6f8-5a314b440668")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ENV_B" output
+			(at 81.28 78.74 0)
+			(uuid "736eb930-958a-45bf-aa08-da9c19506675")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SW" output
+			(at 81.28 82.55 0)
+			(uuid "91718d92-31f4-4c67-b137-cda7c5fa839f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "drum-trigger-module"
+				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
