@@ -2113,7 +2113,7 @@
 		(uuid "a7498045-4a1c-47ae-b2c7-045effcf0496")
 	)
 	(no_connect
-		(at 209.55 67.31)
+		(at 209.55 53.34)
 		(uuid "cbb0b474-7885-44f9-96d6-a2b9f7c657ae")
 	)
 	(wire
@@ -2348,7 +2348,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 69.85) (xy 196.85 69.85)
+			(xy 190.5 55.88) (xy 196.85 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2528,7 +2528,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 69.85) (xy 217.17 69.85)
+			(xy 209.55 55.88) (xy 217.17 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2608,7 +2608,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 72.39) (xy 190.5 72.39)
+			(xy 196.85 58.42) (xy 190.5 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2638,7 +2638,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 72.39) (xy 217.17 72.39)
+			(xy 209.55 58.42) (xy 217.17 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2998,7 +2998,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 67.31) (xy 196.85 67.31)
+			(xy 190.5 53.34) (xy 196.85 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3417,7 +3417,7 @@
 		(uuid "3900477e-323b-4bd1-a62e-e1cda20e6d2b")
 	)
 	(label "RXD0"
-		(at 190.5 72.39 0)
+		(at 190.5 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3437,7 +3437,7 @@
 		(uuid "39a28cb6-3ede-4106-95d2-10fd01d05f19")
 	)
 	(label "EN"
-		(at 190.5 67.31 0)
+		(at 190.5 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3697,7 +3697,7 @@
 		(uuid "af25eca3-c7dc-4132-8dba-b46fbdbe3e29")
 	)
 	(label "TXD0"
-		(at 190.5 69.85 0)
+		(at 190.5 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3727,7 +3727,7 @@
 		(uuid "b450c1ce-fff4-4c8a-a387-b14740405187")
 	)
 	(label "BOOT"
-		(at 217.17 72.39 180)
+		(at 217.17 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6012,7 +6012,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x03_Odd_Even")
-		(at 201.93 69.85 0)
+		(at 201.93 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6023,7 +6023,7 @@
 		(fields_autoplaced yes)
 		(uuid "b73cf04a-db95-4506-99c5-a72b19473768")
 		(property "Reference" "J4"
-			(at 203.2 60.96 0)
+			(at 203.2 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6033,7 +6033,7 @@
 			)
 		)
 		(property "Value" "PROG"
-			(at 203.2 63.5 0)
+			(at 203.2 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6043,7 +6043,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
-			(at 201.93 69.85 0)
+			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6054,7 +6054,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 69.85 0)
+			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6065,7 +6065,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 201.93 69.85 0)
+			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6442,7 +6442,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 217.17 69.85 90)
+		(at 217.17 55.88 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6453,7 +6453,7 @@
 		(dnp no)
 		(uuid "e1ab0e27-75a7-4857-a823-4215e6825186")
 		(property "Reference" "#PWR0176"
-			(at 223.52 69.85 0)
+			(at 223.52 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +6464,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 222.25 69.85 0)
+			(at 222.25 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6474,7 +6474,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 69.85 0)
+			(at 217.17 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6485,7 +6485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 69.85 0)
+			(at 217.17 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6496,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 69.85 0)
+			(at 217.17 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
