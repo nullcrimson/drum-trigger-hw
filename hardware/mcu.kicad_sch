@@ -4188,7 +4188,7 @@
 				)
 			)
 		)
-		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, U.FL connector for an external antenna, SMD"
 			(at 143.51 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6019,7 +6019,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b73cf04a-db95-4506-99c5-a72b19473768")
 		(property "Reference" "J4"

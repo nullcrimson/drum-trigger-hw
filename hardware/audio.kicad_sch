@@ -5052,7 +5052,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4e166c31-30ab-48c2-87c4-e27e1b5d4058")
 		(property "Reference" "J6"

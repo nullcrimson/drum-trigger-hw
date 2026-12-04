@@ -8081,7 +8081,7 @@
 				)
 			)
 		)
-		(property "Spec" "tantalum, 10 V or more, case B"
+		(property "Spec" "tantalum, 10 V or more, case A (EIA-3216-18)"
 			(at 190.5 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8185,7 +8185,7 @@
 				)
 			)
 		)
-		(property "Spec" "tantalum, 10 V or more, case B"
+		(property "Spec" "tantalum, 10 V or more, case A (EIA-3216-18)"
 			(at 201.93 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8364,7 +8364,7 @@
 				)
 			)
 		)
-		(property "Spec" "X7R, 16 V"
+		(property "Spec" "X5R or X7R, 16 V or more"
 			(at 69.85 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -14433,7 +14433,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C15195"
 			(at 107.95 158.75 0)
 			(hide yes)
 			(show_name no)
