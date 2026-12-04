@@ -16,12 +16,12 @@
 (rule "VBUS on outer layers: 0.6 mm (fits the 0.6 mm USB-C, USBLC6 and 0603 pads)"
   (layer outer)
   (constraint track_width (min 0.5mm) (opt 0.6mm))
-  (condition "A.NetName == 'VBUS' || A.NetName == 'Net-(F1-Pad1)'"))
+  (condition "A.NetName == 'VBUS' || A.NetName == '/Power/VBUS_RAW'"))
 
 (rule "VBUS on PWR (In2, 0.5 oz): 0.6 mm, at least 0.5 mm (feeds only the TPS65131 and the audio LDO; the AMS1117 is fed on Top)"
   (layer In2.Cu)
   (constraint track_width (min 0.5mm) (opt 0.6mm))
-  (condition "A.NetName == 'VBUS' || A.NetName == 'Net-(F1-Pad1)'"))
+  (condition "A.NetName == 'VBUS' || A.NetName == '/Power/VBUS_RAW'"))
 
 # +3V3 on PWR: the router defaults to 1.0 mm for the trunk (~0.5 A peak); taps to pull-ups and
 # small loads may be narrowed to 0.3 mm. Reasoning: docs/3-hardware/power.md, Layout rules.

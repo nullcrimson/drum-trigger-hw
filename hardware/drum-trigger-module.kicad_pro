@@ -506,6 +506,25 @@
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
+        "name": "AudioOut",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
         "name": "Converter",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
@@ -605,7 +624,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(F1-Pad1)"
+        "pattern": "/Power/VBUS_RAW"
       },
       {
         "netclass": "Supply",
@@ -637,7 +656,7 @@
       },
       {
         "netclass": "Converter",
-        "pattern": "Net-(C15-Pad1)"
+        "pattern": "Net-(C17-Pad1)"
       },
       {
         "netclass": "Converter",
@@ -670,6 +689,22 @@
       {
         "netclass": "Shield",
         "pattern": "Net-(J1-SHIELD)"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "Net-(U10-VNEG)"
+      },
+      {
+        "netclass": "AudioOut",
+        "pattern": "/Audio/OUT_?_HV"
+      },
+      {
+        "netclass": "AudioOut",
+        "pattern": "Net-(D25-A2)"
+      },
+      {
+        "netclass": "AudioOut",
+        "pattern": "Net-(D27-A2)"
       }
     ]
   },
@@ -885,7 +920,7 @@
         "uuid": "856b95d7-4621-49ff-9acf-6268e5db049b"
       }
     ],
-    "used_designators": "C94,#PWR169",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

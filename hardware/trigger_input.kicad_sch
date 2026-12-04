@@ -1347,7 +1347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4227e79c-0da3-4b5a-b654-8da6334541e8")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR065"
 			(at 171.45 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -1407,11 +1407,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "#PWR063")
+					(reference "#PWR065")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "#PWR067")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -1429,7 +1429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "787a60c3-806f-4193-8688-1b661d581ca0")
-		(property "Reference" "R35"
+		(property "Reference" "R36"
 			(at 132.08 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1513,11 +1513,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "R35")
+					(reference "R36")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "R37")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -1535,7 +1535,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bd769c5-6c9b-49af-b315-6d2c0ff9e333")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR067"
 			(at 154.94 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -1595,11 +1595,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "#PWR065")
+					(reference "#PWR067")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "#PWR069")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -1617,7 +1617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9101c22b-fc1e-4126-aeef-b858f2a355ad")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR064"
 			(at 121.92 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1677,11 +1677,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "#PWR062")
+					(reference "#PWR064")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "#PWR066")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -1807,7 +1807,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b4ce8f53-94fa-4b6c-a7eb-c2d3498e0ed0")
-		(property "Reference" "C40"
+		(property "Reference" "C49"
 			(at 162.56 107.9435 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1893,11 +1893,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "C40")
+					(reference "C49")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "C41")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -1915,7 +1915,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edb515ab-9afa-4874-8673-60e847d894d4")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR066"
 			(at 140.97 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1976,11 +1976,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "#PWR064")
+					(reference "#PWR066")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "#PWR068")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -1998,7 +1998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3726955-93e8-4519-a91a-4b5ba945e059")
-		(property "Reference" "R36"
+		(property "Reference" "R37"
 			(at 132.08 101.6 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2082,11 +2082,11 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/25fb297c-b444-45cd-99e7-9a76a6d77266"
-					(reference "R36")
+					(reference "R37")
 					(unit 1)
 				)
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b/d9f20073-a471-4240-a806-7e53bea1f90d"
-					(reference "R38")
+					(reference "R39")
 					(unit 1)
 				)
 			)

@@ -5,7 +5,7 @@ drum triggers in, sampled sound out, USB MIDI over USB-C, configured from a phon
 
 ![3D view, top](docs/images/01-3d-top.png)
 
-**Status:** rev A, layout in progress (not yet ordered).
+**Status:** rev B, layout complete, not yet ordered. Changes per revision: [CHANGELOG.md](CHANGELOG.md).
 
 ## Specifications
 
@@ -24,14 +24,14 @@ drum triggers in, sampled sound out, USB MIDI over USB-C, configured from a phon
 
 | Sheet | Content |
 |---|---|
-| Power | USB-C input (PTC, TVS, USB ESD), AMS1117 +3V3, XC6206 +3.3VA, TPS65131 boost/inverter with 78L05 and RC filters for +/-5VA |
+| Power | USB-C input (P-FET VBUS soft start, TVS, USB ESD), AMS1117 +3V3, XC6206 +3.3VA, TPS65131 boost/inverter with 78L05 and RC filters for +/-5VA |
 | Trigger Input (x2) | 1/4" TRS jack; ring DC path (1 M pull-up, 1 M series, BAV99 clamp, 1 nF) to a GPIO for switch-type pads |
 | Analog Frontend (x2, inside Trigger Input) | Per piezo channel: RF filter and 100 V AC coupling, precision rectifier, soft-knee diode compressor, full-wave combiner, peak-hold; LM324 on +/-5VA |
 | ADC Buffers | LM324 unity-gain buffers (single supply) and, at each ESP32 ADC pin, 10 k + BAV99 + 1 nF clamp with a 1 M offset pull-up |
 | MCU | ESP32-S3 module, EN / BOOT / PAIR buttons, status LEDs, 2 x 3 programming header (ESP-Prog pinout) |
 | Audio | PCM5102A, output filter, per-leg phantom / ESD protection (100 R, bidirectional TVS, 2.2 uF 100 V DC block, 100 k bleed), jack sense, I2S test header |
 | Storage | W25Q128 SPI NOR on its own bus, microSD with a P-FET power switch and card detect |
-| MIDI | DIN MIDI IN / OUT / THRU on 3.5 mm TRS. **Not fitted on rev A:** parts are excluded from the board and the BOM |
+| MIDI | DIN MIDI IN / OUT / THRU on 3.5 mm TRS. **Not fitted on rev A or rev B:** parts are excluded from the board and the BOM |
 
 ## Images
 

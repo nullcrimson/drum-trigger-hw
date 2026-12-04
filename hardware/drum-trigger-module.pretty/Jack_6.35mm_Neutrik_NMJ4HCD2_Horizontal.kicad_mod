@@ -401,13 +401,13 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/3dmodels/Jack_6.35mm_Neutrik_NMJ4HCD2_Horizontal.step"
 		(offset
-			(xyz -4 -8.115 0)
+			(xyz 16.7 -8.115 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 90)
+			(xyz -90 0 -90)
 		)
 	)
 )
