@@ -22,25 +22,31 @@ drum triggers in, sampled sound out, USB MIDI over USB-C, configured from a phon
 
 ## Schematic sheets
 
-| Sheet | Content |
-|---|---|
-| Power | USB-C input (P-FET VBUS soft start, TVS, USB ESD), AMS1117 +3V3, XC6206 +3.3VA, TPS65131 boost/inverter with 78L05 and RC filters for +/-5VA |
-| Trigger Input (x2) | 1/4" TRS jack; ring DC path (1 M pull-up, 1 M series, BAV99 clamp, 1 nF) to a GPIO for switch-type pads |
-| Analog Frontend (x2, inside Trigger Input) | Per piezo channel: RF filter and 100 V AC coupling, precision rectifier, soft-knee diode compressor, full-wave combiner, peak-hold; LM324 on +/-5VA |
-| ADC Buffers | LM324 unity-gain buffers (single supply) and, at each ESP32 ADC pin, 10 k + BAV99 + 1 nF clamp with a 1 M offset pull-up |
-| MCU | ESP32-S3 module, EN / BOOT / PAIR buttons, status LEDs, 2 x 3 programming header (ESP-Prog pinout) |
-| Audio | PCM5102A, output filter, per-leg phantom / ESD protection (100 R, bidirectional TVS, 2.2 uF 100 V DC block, 100 k bleed), jack sense, I2S test header |
-| Storage | W25Q128 SPI NOR on its own bus, microSD with a P-FET power switch and card detect |
-| MIDI | DIN MIDI IN / OUT / THRU on 3.5 mm TRS. **Not fitted on rev A or rev B:** parts are excluded from the board and the BOM |
+In schematic page order; numbers match the image files (1: [block diagram](docs/images/sch-01-block-diagram.png)). Trigger Input 2 repeats sheets 3 and 4.
+
+| # | Sheet | Content |
+|---|---|---|
+| 2 | [Power](docs/images/sch-02-power.png) | USB-C input (P-FET VBUS soft start, TVS, USB ESD), AMS1117 +3V3, XC6206 +3.3VA, TPS65131 boost/inverter with 78L05 and RC filters for +/-5VA |
+| 3 | [Trigger Input (x2)](docs/images/sch-03-trigger-input.png) | 1/4" TRS jack; ring DC path (1 M pull-up, 1 M series, BAV99 clamp, 1 nF) to a GPIO for switch-type pads |
+| 4 | [Analog Frontend (x2, inside Trigger Input)](docs/images/sch-04-analog-frontend.png) | Per piezo channel: RF filter and 100 V AC coupling, precision rectifier, soft-knee diode compressor, full-wave combiner, peak-hold; LM324 on +/-5VA |
+| 5 | [ADC Buffers](docs/images/sch-05-adc-buffers.png) | LM324 unity-gain buffers (single supply) and, at each ESP32 ADC pin, 10 k + BAV99 + 1 nF clamp with a 1 M offset pull-up |
+| 6 | [MCU](docs/images/sch-06-mcu.png) | ESP32-S3 module, EN / BOOT / PAIR buttons, status LEDs, 2 x 3 programming header (ESP-Prog pinout) |
+| 7 | [Storage](docs/images/sch-07-storage.png) | W25Q128 SPI NOR on its own bus, microSD with a P-FET power switch and card detect |
+| 8 | [Audio](docs/images/sch-08-audio.png) | PCM5102A, output filter, per-leg phantom / ESD protection (100 R, bidirectional TVS, 2.2 uF 100 V DC block, 100 k bleed), jack sense, I2S test header |
+| 9 | [MIDI](docs/images/sch-09-midi.png) | DIN MIDI IN / OUT / THRU on 3.5 mm TRS. **Not fitted on rev A or rev B:** parts are excluded from the board and the BOM |
 
 ## Images
 
-| | |
+| # | Image |
 |---|---|
-| [3D top](docs/images/01-3d-top.png) | [3D bottom](docs/images/08-3d-bottom.png) |
-| [Top copper](docs/images/02-top-copper.png) | [In1 (GND)](docs/images/03-in1-gnd.png) |
-| [In2 (power)](docs/images/04-in2-power.png) | [Bottom copper](docs/images/05-bottom-copper.png) |
-| [Top silkscreen](docs/images/06-top-silkscreen.png) | [Bottom silkscreen](docs/images/07-bottom-silkscreen.png) |
+| 1 | [3D top](docs/images/01-3d-top.png) |
+| 2 | [3D bottom](docs/images/02-3d-bottom.png) |
+| 3 | [Top copper](docs/images/03-top-copper.png) |
+| 4 | [In1 (GND)](docs/images/04-in1-gnd.png) |
+| 5 | [In2 (power)](docs/images/05-in2-power.png) |
+| 6 | [Bottom copper](docs/images/06-bottom-copper.png) |
+| 7 | [Top silkscreen](docs/images/07-top-silkscreen.png) |
+| 8 | [Bottom silkscreen](docs/images/08-bottom-silkscreen.png) |
 
 Schematic: [PDF](docs/schematic.pdf), sheets as PNG in `docs/images/sch-*.png`.
 All layers with reference designators: [PDF](docs/pcb-layers.pdf).

@@ -1,75 +1,70 @@
 # Changelog
 
-Board revisions are tagged in git (`rev-a`, `rev-b`). Reference designators changed between the
-two revisions (the schematic was re-annotated), so the parts below are named by function first.
+Board revisions are git tags (`rev-a`, `rev-b`). Reference designators changed between rev A and
+rev B (re-annotation); parts are named by function where the reference differs.
 
 ## rev B
 
 Not yet ordered.
 
-### Fixes that would have stopped rev A from working
+### Fixes
 
-- **1/4" jack pinout.** The NMJ6HCD2 / NMJ4HCD2 footprints were placed with the nose toward the box
-  wall, but the pad names assumed the opposite direction. The real jack sits rotated 180 degrees
-  against the pad names (pad T = real SN, R = RN, S = TN), so on rev A no trigger signal or audio
-  output reached the jacks. All four jacks are rotated 180 degrees, so the pads now match Neutrik's
-  drawings ST-NMJ6HCD2 / ST-NMJ4HCD2. The jack nets are rerouted, and the 3D model orientation
-  is corrected in the project footprint library.
-- **USB-C did not fit the enclosure.** The receptacle sat 3-4 mm behind the inner wall, so a plug
-  could not seat. The board has a new 13.7 mm wide tab at the USB-C edge, and J1 moved 2.5 mm
-  toward the wall. A collision check of the board against Hammond's STEP model leaves 0.7 mm
-  between the shell and the inner wall. The USB fan-out is rerouted.
+- 1/4" jacks rotated 180 degrees: pad names now match Neutrik ST-NMJ6HCD2 / ST-NMJ4HCD2 (rev A: no
+  trigger signal or audio output at the jacks)
+- Jack nets rerouted
+- Jack 3D model orientation corrected in the project footprints
+- USB-C: board tab at the USB-C edge (13.7 mm wide, 2.5 mm deep)
+- USB-C: J1 moved 2.5 mm toward the wall (rev A: plug could not seat)
+- USB fan-out rerouted
 
 ### Mechanical
 
-- The jacks moved 0.9 mm toward the side walls. The nose tip is now 0.26 mm from the inner wall,
-  so the board still drops straight into the box. A spacer and the jack's panel nut through the
-  wall now clamp each jack to the box.
-- One M2 mounting hole (H1) near USB-C; the second hole was removed.
-- An enclosure placeholder footprint (ENC1, board only, not in the BOM or position files) shows
-  the Hammond 1590BB at 40 % opacity in the 3D viewer. Its STEP model is not committed; see
-  `hardware/3dmodels/README.md`.
+- Jacks moved 0.9 mm toward the end walls (nose 0.26 mm from the inner wall)
+- One M2 mounting hole H1 near USB-C; second hole removed
+- Enclosure placeholder ENC1 (Hammond 1590BB, 3D view only, not in BOM or position files)
 
 ### Circuit
 
-- VBUS soft start (P-FET) added; the input fuse was removed.
-- Clamps on the output jack-detect lines.
-- Extra decoupling on the boost / inverter converter.
+- VBUS soft start (P-FET) added
+- Input fuse removed
+- Clamps on the output jack-detect lines
+- Extra decoupling on the boost / inverter converter
 
 ### Layout
 
-- Net classes: AudioOut (0.5 mm) for the line outputs after the DAC filter, Power (0.6 mm) for
-  VBUS and the raw USB VBUS, Supply (0.4 mm) for the DAC negative rail. The +3V3 trunk from the
-  regulator to the module is 1.0 mm on the power layer (down to 0.4-0.8 mm on Top near the parts).
-  The net class patterns now use net names that survive re-annotation.
-- Custom rules (`.kicad_dru`) updated for the renamed raw VBUS net.
-- Vias moved out of small SMD pads (0402 / 0603 / SOT-23 / 0805), to avoid solder wicking.
-- Decoupling moved closer to its pins: DAC charge pump and AVDD, microSD supply, ADC filter caps.
-- Audio output protection parts moved next to the output jacks. The ring DC-sense resistors moved
-  next to the input jacks.
-- Starved thermals and clearance problems fixed. DRC, ERC and schematic parity are clean.
-- Silkscreen tidied; purpose labels added (USB, IN 1/2, OUT L/R, PROG, microSD, I2S, EN, BOOT,
-  PAIR, test-point net names including VBUS). Board text reads "rev B".
+- Net classes: AudioOut 0.5 mm, Power 0.6 mm (VBUS, raw VBUS), Supply 0.4 mm (DAC negative rail)
+- +3V3 trunk 1.0 mm on the power layer
+- Net class patterns use re-annotation-stable net names
+- `.kicad_dru` updated for the renamed raw VBUS net
+- Vias moved out of small SMD pads (0402 / 0603 / SOT-23 / 0805)
+- Decoupling moved closer: DAC charge pump, AVDD, microSD supply, ADC filter caps
+- Audio output protection moved next to the output jacks
+- Ring DC-sense resistors moved next to the input jacks
+- Starved thermals and clearance violations fixed
+- Silkscreen purpose labels: USB, IN 1/2, OUT L/R, PROG, microSD, I2S, EN, BOOT, PAIR, test-point
+  nets
+- Board text "rev B"
+- Bottom silkscreen: designer credit and QR code (`Logo_DesignedBy`)
 
-### BOM (checked against the JLCPCB / LCSC library)
+### BOM
 
-- C32 (10 nF): LCSC part changed from C57112 (0603) to C15195 (0402, 50 V X7R, Basic), matching
-  its 0402 footprint.
-- C2 / C3 (10 uF tantalum): Spec field corrected to case A (EIA-3216-18), matching the part
-  (C7171) and the footprint.
-- C8 (1 uF 0402): Spec relaxed to X5R or X7R, matching the Basic part C52923 (X5R, 25 V).
-- Hand-soldered parts are Do Not Populate, so JLC assembles SMD parts only: the four 1/4" jacks
-  (J2, J3, J5, J7), the programming header J4 and the I2S test header J6. Test points and the
-  mounting hole are excluded from the position file.
-- U9 description corrected: the WROOM-1U has a U.FL connector for an external antenna.
+- C32: LCSC C57112 (0603) -> C15195 (0402)
+- C2 / C3: Spec case B -> case A (EIA-3216-18)
+- C8: Spec X7R -> X5R or X7R
+- U9: description "onboard antenna" -> U.FL connector
+- DNP (hand-soldered): jacks J2 / J3 / J5 / J7, headers J4 / J6
+- Test points and mounting hole excluded from the position file
+
+### Schematic
+
+- Page numbers in reading order: block diagram, power, trigger input, analog front end, ADC
+  buffers, MCU, storage, audio, MIDI
 
 ### Known open items
 
-- Enclosure: Hammond's drawing gives 113.83 mm inside length at the opening, while the STEP model
-  gives 115.0. Measure the real box before ordering: at 113.83 the jack noses would touch the wall.
-- Output channel order: OUT L sits on the right when facing the output side (decide: swap at the
-  DAC or in firmware).
-- MIDI (3.5 mm TRS) is still not on the board.
+- Hammond drawing (113.83 mm inside length) vs STEP model (115.0 mm): measure the box
+- OUT L on the right when facing the output wall
+- MIDI not on the board
 
 ## rev A
 

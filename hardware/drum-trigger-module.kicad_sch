@@ -662,7 +662,7 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
-					(page "9")
+					(page "10")
 				)
 			)
 		)
@@ -804,7 +804,7 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
-					(page "4")
+					(page "5")
 				)
 			)
 		)
@@ -1176,7 +1176,7 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
-					(page "10")
+					(page "11")
 				)
 			)
 		)
@@ -1448,7 +1448,7 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
-					(page "11")
+					(page "9")
 				)
 			)
 		)
@@ -1524,7 +1524,7 @@
 		(instances
 			(project "drum-trigger-module"
 				(path "/856b95d7-4621-49ff-9acf-6268e5db049b"
-					(page "5")
+					(page "3")
 				)
 			)
 		)
