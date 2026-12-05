@@ -58,14 +58,13 @@ Not yet ordered.
 - C2 / C3 (10 uF tantalum): Spec field corrected to case A (EIA-3216-18), matching the part
   (C7171) and the footprint.
 - C8 (1 uF 0402): Spec relaxed to X5R or X7R, matching the Basic part C52923 (X5R, 25 V).
-- J4 (programming header) and J6 (I2S test header) set to Do Not Populate (hand-soldered when
-  needed).
+- Hand-soldered parts are Do Not Populate, so JLC assembles SMD parts only: the four 1/4" jacks
+  (J2, J3, J5, J7), the programming header J4 and the I2S test header J6. Test points and the
+  mounting hole are excluded from the position file.
 - U9 description corrected: the WROOM-1U has a U.FL connector for an external antenna.
 
 ### Known open items
 
-- J5 / J7 (NMJ4HCD2) are not stocked at JLC and J2 / J3 (NMJ6HCD2) have low stock: hand-solder
-  the jacks or supply them to JLC.
 - Enclosure: Hammond's drawing gives 113.83 mm inside length at the opening, while the STEP model
   gives 115.0. Measure the real box before ordering: at 113.83 the jack noses would touch the wall.
 - Output channel order: OUT L sits on the right when facing the output side (decide: swap at the
