@@ -37,6 +37,7 @@ Not yet ordered.
 - Net class patterns use re-annotation-stable net names
 - `.kicad_dru` updated for the renamed raw VBUS net
 - Vias moved out of small SMD pads (0402 / 0603 / SOT-23 / 0805)
+- U5 / U9 ground-pad thermal vias 0.2 mm -> 0.3 mm drill (standard via class at JLC)
 - Decoupling moved closer: DAC charge pump, AVDD, microSD supply, ADC filter caps
 - Audio output protection moved next to the output jacks
 - Ring DC-sense resistors moved next to the input jacks

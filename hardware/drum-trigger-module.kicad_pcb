@@ -8348,7 +8348,7 @@
 		(pad "41" thru_hole circle
 			(at -2.9 -1.39)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8361,7 +8361,7 @@
 		(pad "41" thru_hole circle
 			(at -2.9 0.01)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8374,7 +8374,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 -2.09)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8387,7 +8387,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 -0.69)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8400,7 +8400,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 0.71)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8413,7 +8413,7 @@
 		(pad "41" thru_hole circle
 			(at -1.5 -1.39)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8437,7 +8437,7 @@
 		(pad "41" thru_hole circle
 			(at -1.5 0.01)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8450,7 +8450,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 -2.09)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8463,7 +8463,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 -0.69)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8476,7 +8476,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 0.71)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8489,7 +8489,7 @@
 		(pad "41" thru_hole circle
 			(at -0.1 -1.39)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -8502,7 +8502,7 @@
 		(pad "41" thru_hole circle
 			(at -0.1 0.01)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -30596,7 +30596,7 @@
 		(pad "25" thru_hole circle
 			(at -0.975 -0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30608,7 +30608,7 @@
 		(pad "25" thru_hole circle
 			(at -0.975 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30620,7 +30620,7 @@
 		(pad "25" thru_hole circle
 			(at -0.975 0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30632,7 +30632,7 @@
 		(pad "25" thru_hole circle
 			(at 0 -0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30644,7 +30644,7 @@
 		(pad "25" thru_hole circle
 			(at 0 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30678,7 +30678,7 @@
 		(pad "25" thru_hole circle
 			(at 0 0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30690,7 +30690,7 @@
 		(pad "25" thru_hole circle
 			(at 0.975 -0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30702,7 +30702,7 @@
 		(pad "25" thru_hole circle
 			(at 0.975 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -30714,7 +30714,7 @@
 		(pad "25" thru_hole circle
 			(at 0.975 0.975 90)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -72032,50 +72032,12 @@
 	)
 	(dimension
 		(type orthogonal)
-		(layer "User.1")
-		(uuid "074a0f1e-d5d3-420c-83b6-6ac2c1ff018c")
+		(layer "Dwgs.User")
+		(uuid "d2d6263a-109b-42e6-87cb-735c3d2f9925")
 		(pts
-			(xy 93.67 143.58) (xy 206.33 143.58)
+			(xy 102 140) (xy 133.5 57.5)
 		)
-		(height 9.52)
-		(orientation 0)
-		(format
-			(prefix "")
-			(suffix "")
-			(units 3)
-			(units_format 0)
-			(precision 4)
-			(suppress_zeroes yes)
-		)
-		(style
-			(thickness 0.1)
-			(arrow_length 1.27)
-			(text_position_mode 0)
-			(arrow_direction outward)
-			(extension_height 0.58642)
-			(extension_offset 0.5)
-			(keep_text_aligned yes)
-		)
-		(gr_text "112.66"
-			(at 150 151.95 0)
-			(layer "User.1")
-			(uuid "074a0f1e-d5d3-420c-83b6-6ac2c1ff018c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-	)
-	(dimension
-		(type orthogonal)
-		(layer "User.1")
-		(uuid "39c4d7ce-a4d3-43f3-aaba-adbf7fe31acb")
-		(pts
-			(xy 94.72 143.7) (xy 94.72 56.54)
-		)
-		(height -11.27)
+		(height -17.6)
 		(orientation 1)
 		(format
 			(prefix "")
@@ -72094,48 +72056,10 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "87.16"
-			(at 82.3 100.12 90)
-			(layer "User.1")
-			(uuid "39c4d7ce-a4d3-43f3-aaba-adbf7fe31acb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-	)
-	(dimension
-		(type orthogonal)
-		(layer "User.1")
-		(uuid "94cd4ad2-e855-4d49-9c8b-9595e137b93c")
-		(pts
-			(xy 97 135) (xy 97 65)
-		)
-		(height -8.65)
-		(orientation 1)
-		(format
-			(prefix "")
-			(suffix "")
-			(units 3)
-			(units_format 0)
-			(precision 4)
-			(suppress_zeroes yes)
-		)
-		(style
-			(thickness 0.1)
-			(arrow_length 1.27)
-			(text_position_mode 0)
-			(arrow_direction outward)
-			(extension_height 0.58642)
-			(extension_offset 0.5)
-			(keep_text_aligned yes)
-		)
-		(gr_text "70"
-			(at 87.2 100 90)
-			(layer "User.1")
-			(uuid "94cd4ad2-e855-4d49-9c8b-9595e137b93c")
+		(gr_text "82.5"
+			(at 83.25 98.75 90)
+			(layer "Dwgs.User")
+			(uuid "d2d6263a-109b-42e6-87cb-735c3d2f9925")
 			(effects
 				(font
 					(size 1 1)
