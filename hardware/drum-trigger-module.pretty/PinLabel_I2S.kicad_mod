@@ -1,0 +1,254 @@
+(footprint "PinLabel_I2S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pin label window for the I2S header, silkscreen only")
+	(property "Reference" "LBL2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "433a7958-2f42-43be-b600-710bcb1d2bd3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "PinLabel_I2S"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0104ad17-47cd-4fbf-9ea0-9b8b00b754ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11696432-8e69-44d7-8aa3-1686772abdec")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9572eb7a-1e16-4931-ace8-8218f8548c6c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 0)
+		(end 7.1 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b497724b-489c-4281-8bbd-3792fef1e76d")
+	)
+	(fp_line
+		(start 0 1.8)
+		(end 7.1 1.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "099e19c7-996e-4212-a9e0-91cc45f6e1e8")
+	)
+	(fp_line
+		(start 0 2.1)
+		(end 7.1 2.1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d816f464-71f8-41db-a322-62f71f106a39")
+	)
+	(fp_line
+		(start 0 3.9)
+		(end 7.1 3.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9cfcb035-5a02-4a45-bd6c-cd464930950f")
+	)
+	(fp_line
+		(start 0 5.7)
+		(end 7.1 5.7)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "40687a00-4461-4e03-90dd-05097ad4b50b")
+	)
+	(fp_line
+		(start 0 7.5)
+		(end 7.1 7.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e65bb3a0-8a94-49cd-8f20-058a7c3dcb57")
+	)
+	(fp_line
+		(start 0 9.3)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4a387e4a-6243-4930-b012-3b383842a862")
+	)
+	(fp_line
+		(start 1.9 2.1)
+		(end 1.9 9.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2a8cfb05-c7d6-46ec-9beb-7ef8a82dcce4")
+	)
+	(fp_line
+		(start 7.1 0)
+		(end 7.1 9.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "75b7b603-832f-4a83-be9d-e2397ff9fc79")
+	)
+	(fp_line
+		(start 7.1 9.3)
+		(end 0 9.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c12b814b-e1e2-47a8-8758-3cb0b64fe95f")
+	)
+	(fp_text user "1"
+		(at 0.95 3 0)
+		(layer "F.SilkS")
+		(uuid "9dc8a34a-45c3-4380-8f84-ae96ad34d2d6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "2"
+		(at 0.95 4.8 0)
+		(layer "F.SilkS")
+		(uuid "2330a5d8-2c91-43cc-af1d-0acdd3128d23")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3"
+		(at 0.95 6.6 0)
+		(layer "F.SilkS")
+		(uuid "d2e0e979-3bca-4bf8-9748-59a02a229293")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "4"
+		(at 0.95 8.4 0)
+		(layer "F.SilkS")
+		(uuid "1f04a14f-5645-4b09-9bcc-7ab0b4346db2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "I2S"
+		(at 3.55 0.9 0)
+		(layer "F.SilkS")
+		(uuid "71252680-ba66-4101-ab30-af76636eee18")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(fp_text user "BCK"
+		(at 4.5 3 0)
+		(layer "F.SilkS")
+		(uuid "cc64818a-449b-4dbf-ba7d-1b843c343675")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "DIN"
+		(at 4.5 4.8 0)
+		(layer "F.SilkS")
+		(uuid "cb3d9f63-3eeb-4c7f-b6a5-132181a09d27")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "LRCK"
+		(at 4.5 6.6 0)
+		(layer "F.SilkS")
+		(uuid "98865cf2-5ce9-41b0-a97a-4baaa6733bf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "XSMT"
+		(at 4.5 8.4 0)
+		(layer "F.SilkS")
+		(uuid "4c9f1289-562e-470d-a48f-f3ca9e6d32be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
