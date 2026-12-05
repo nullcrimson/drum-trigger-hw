@@ -46,6 +46,7 @@ Not yet ordered.
 - Board text "rev B"
 - Bottom silkscreen: designer credit and QR code (`Logo_DesignedBy`)
 - Pin label windows: PROG frame around J4 (`PinLabel_PROG`), I2S table beside J6 (`PinLabel_I2S`)
+- JLC order-number placeholder text removed (order with "Remove Mark")
 
 ### BOM
 

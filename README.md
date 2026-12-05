@@ -77,9 +77,11 @@ docs/
 
 - Fabrication and assembly: JLCPCB, 4-layer, JLC04161H-7628 stackup; part numbers in the `LCSC`
   symbol field.
-- Hand-soldered: the four 1/4" jacks (Neutrik, not stocked at LCSC) and the J4 programming header.
-- JLC order number: reserved on the bottom silkscreen (`JLCJLCJLCJLC`); choose "Specify a location"
-  when ordering.
+- Hand-soldered (DNP in the BOM): the four 1/4" jacks (Neutrik, not stocked at JLC), the J4
+  programming header and the J6 I2S header. U9 (ESP32-S3 module) is a Standard-PCBA-only part at
+  JLC: order Economic PCBA with U9 not placed and solder it by hand (ground pad from below with hot
+  air or a hotplate).
+- JLC order number: no placeholder on the board; choose "Mark on PCB: Remove Mark" when ordering.
 - Export BOM and placement files with "Exclude DNP" ticked.
 
 ## Licence

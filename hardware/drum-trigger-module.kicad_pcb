@@ -72030,17 +72030,6 @@
 			)
 		)
 	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 200.1 124.45 90)
-		(layer "F.SilkS")
-		(uuid "9e4e1bc0-d6bc-4cd3-88f3-cb021e82e331")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(dimension
 		(type orthogonal)
 		(layer "User.1")
