@@ -49,6 +49,12 @@ Not yet ordered.
   rules use the new name
 - +3V3 trunk 1.0 mm on the power layer (rev A 0.4 mm)
 - Vias moved out of pads smaller than 1.0 mm (11 in rev A, none in rev B)
+- Vias also moved out of the supply-capacitor pads on -5V_PRE, -5VA and +3V3 (1206 / 0805,
+  rings 0.19-0.81 mm from the pad edge)
+- +3V3 copper area around the AMS1117 tab on the top layer (about 47 mm2), tab connected solid
+  instead of thermal spokes
+- -5V_PRE test point moved 1.7 mm clear of the +5VA capacitor pad (was 1.2 mm), so a probe clip
+  cannot bridge the rails
 - U5 / U9 ground-pad thermal vias 0.2 mm -> 0.3 mm drill (standard via class at JLC)
 - Second vias in the supply paths: VBUS at Q1 (to In2) and at the U1 input, +3V3 at the U1 output
 - Decoupling moved closer: DAC VNEG capacitor C85 2.4 mm from its pin (rev A 4.4 mm), microSD
