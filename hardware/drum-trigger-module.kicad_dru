@@ -1,7 +1,7 @@
 (version 1)
 
 # JLCPCB assembly rules not covered by Board Setup constraints.
-# Values and sources: docs/3-hardware/jlcpcb-capabilities.md
+# Values and sources: docs/3-hardware/manufacturing/jlcpcb-capabilities.md
 
 (rule "JLC: QFN needs 1.0 mm to neighbours (0.5 mm courtyard gap)"
   (constraint courtyard_clearance (min 0.5mm))
@@ -11,20 +11,20 @@
   (constraint edge_clearance (min 2.5mm))
   (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && !A.memberOfFootprint('J*') && !A.memberOfFootprint('TP*')"))
 
-# VBUS widths (values and reasoning: docs/3-hardware/power.md, Layout rules).
+# VBUS widths (values and reasoning: docs/3-hardware/circuits/power.md, Layout).
 # The router uses the opt value as the default width when "use net class widths" is selected.
 (rule "VBUS on outer layers: 0.6 mm (fits the 0.6 mm USB-C, USBLC6 and 0603 pads)"
   (layer outer)
   (constraint track_width (min 0.5mm) (opt 0.6mm))
   (condition "A.NetName == 'VBUS' || A.NetName == '/Power/VBUS_RAW'"))
 
-(rule "VBUS on PWR (In2, 0.5 oz): 0.6 mm, at least 0.5 mm (feeds only the TPS65131 and the audio LDO; the AMS1117 is fed on Top)"
+(rule "VBUS on PWR (In2, 0.5 oz): 0.6 mm, at least 0.5 mm (carries VBUS from Q1 to the AMS1117, the TPS65131 and the audio LDO)"
   (layer In2.Cu)
   (constraint track_width (min 0.5mm) (opt 0.6mm))
   (condition "A.NetName == 'VBUS' || A.NetName == '/Power/VBUS_RAW'"))
 
 # +3V3 on PWR: the router defaults to 1.0 mm for the trunk (~0.5 A peak); taps to pull-ups and
-# small loads may be narrowed to 0.3 mm. Reasoning: docs/3-hardware/power.md, Layout rules.
+# small loads may be narrowed to 0.3 mm. Reasoning: docs/3-hardware/circuits/power.md, Layout.
 (rule "+3V3 on PWR (In2): 1.0 mm default, 0.3 mm taps allowed"
   (layer In2.Cu)
   (constraint track_width (min 0.3mm) (opt 1.0mm))

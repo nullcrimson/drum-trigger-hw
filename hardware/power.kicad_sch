@@ -8435,7 +8435,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 144.78 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8954,7 +8954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 212.09 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9448,7 +9448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 248.92 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -9808,7 +9808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 243.84 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13529,7 +13529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 261.62 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13608,7 +13608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 212.09 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -15026,7 +15026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 115.57 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -15562,7 +15562,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 264.16 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -17465,7 +17465,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 118.11 83.82 0)
 			(hide yes)
 			(show_name no)

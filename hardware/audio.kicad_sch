@@ -3303,7 +3303,7 @@
 		)
 		(uuid "fdb9e8e9-a821-4b41-801a-d74761496069")
 	)
-	(label "OUT_R_HV"
+	(label "OUT_L_HV"
 		(at 228.6 119.38 0)
 		(effects
 			(font
@@ -3333,7 +3333,7 @@
 		)
 		(uuid "48f8154d-ef51-47a4-aafe-aae8dd00e6f7")
 	)
-	(label "OUT_R_RAW"
+	(label "OUT_L_RAW"
 		(at 170.18 119.38 0)
 		(effects
 			(font
@@ -3343,7 +3343,7 @@
 		)
 		(uuid "7c81aee1-bf23-4bca-89d5-36a0410b953c")
 	)
-	(label "OUT_L_RAW"
+	(label "OUT_R_RAW"
 		(at 168.91 71.12 0)
 		(effects
 			(font
@@ -3353,7 +3353,7 @@
 		)
 		(uuid "98b3f836-8f65-48d2-a410-d16994d4d607")
 	)
-	(label "OUT_L_HV"
+	(label "OUT_R_HV"
 		(at 228.6 71.12 0)
 		(effects
 			(font
@@ -3363,7 +3363,7 @@
 		)
 		(uuid "de033ef3-92f9-4532-9af7-4abf104a04e2")
 	)
-	(hierarchical_label "JACK_R"
+	(hierarchical_label "JACK_L"
 		(shape output)
 		(at 177.8 104.14 180)
 		(effects
@@ -3374,7 +3374,7 @@
 		)
 		(uuid "08a5b005-0c6b-4bc8-8442-c35202004007")
 	)
-	(hierarchical_label "JACK_L"
+	(hierarchical_label "JACK_R"
 		(shape output)
 		(at 177.8 55.88 180)
 		(effects
@@ -4007,7 +4007,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
+		(property "Footprint" "drum-trigger-module:TestPoint_Loop_Beaded_D2.0mm_Drill0.9mm"
 			(at 69.85 60.96 0)
 			(hide yes)
 			(show_name no)

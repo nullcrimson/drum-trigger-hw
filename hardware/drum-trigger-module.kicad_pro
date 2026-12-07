@@ -595,6 +595,25 @@
       {
         "bus_width": 12,
         "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "TriggerIn",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
         "diff_pair_gap": 0.2,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.3,
@@ -705,6 +724,14 @@
       {
         "netclass": "AudioOut",
         "pattern": "Net-(D27-A2)"
+      },
+      {
+        "netclass": "TriggerIn",
+        "pattern": "*/TRIG_A_IN"
+      },
+      {
+        "netclass": "TriggerIn",
+        "pattern": "*/TRIG_B_IN"
       }
     ]
   },
@@ -920,7 +947,7 @@
         "uuid": "856b95d7-4621-49ff-9acf-6268e5db049b"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R117",
     "variants": []
   },
   "sheets": [
@@ -933,16 +960,16 @@
       "Power"
     ],
     [
+      "d9f20073-a471-4240-a806-7e53bea1f90d",
+      "Trigger Input 1"
+    ],
+    [
       "939e2dd3-0478-41c9-b406-32468ca29adc",
       "Analog Frontend 1"
     ],
     [
       "25fb297c-b444-45cd-99e7-9a76a6d77266",
       "Trigger Input 2"
-    ],
-    [
-      "d9f20073-a471-4240-a806-7e53bea1f90d",
-      "Trigger Input 1"
     ],
     [
       "939e2dd3-0478-41c9-b406-32468ca29adc",
@@ -957,16 +984,16 @@
       "MCU"
     ],
     [
+      "62ff5a1a-13a5-4d04-82a5-ec0ea9df66f7",
+      "Storage"
+    ],
+    [
       "162d3231-98d7-410f-b788-97d0856d9c6a",
       "Audio"
     ],
     [
       "4bef1552-f529-4bd4-a494-03d15d309559",
       "MIDI"
-    ],
-    [
-      "62ff5a1a-13a5-4d04-82a5-ec0ea9df66f7",
-      "Storage"
     ]
   ],
   "text_variables": {},

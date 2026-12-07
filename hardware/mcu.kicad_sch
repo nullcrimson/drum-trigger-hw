@@ -3666,7 +3666,7 @@
 		)
 		(uuid "a9cf1e87-af84-4c7c-8c2d-4456f6944c00")
 	)
-	(label "JACK_R"
+	(label "JACK_L"
 		(at 171.45 83.82 180)
 		(effects
 			(font
@@ -3746,7 +3746,7 @@
 		)
 		(uuid "bb4579a2-c09c-4628-a8ac-347724ead811")
 	)
-	(label "JACK_L"
+	(label "JACK_R"
 		(at 171.45 96.52 180)
 		(effects
 			(font

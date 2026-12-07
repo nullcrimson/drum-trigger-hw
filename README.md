@@ -17,7 +17,7 @@ drum triggers in, sampled sound out, USB MIDI over USB-C, configured from a phon
 | Storage | 16 MB SPI NOR (sample cache), microSD (sample library) |
 | USB | USB-C device: power (5 V only), USB MIDI, firmware update |
 | Power | USB-C 5 V; +3V3 digital, +3.3VA for the DAC, +/-5VA for the analog front end (boost + inverter) |
-| PCB | 106 x 80 mm, 4 layers (JLC04161H-7628, 1.6 mm), parts on top only |
+| PCB | 106 x 80 mm plus a 13.7 x 2.5 mm USB-C tab (106.05 x 82.55 mm overall), 4 layers (JLC04161H-7628, 1.6 mm), parts on top only |
 | Enclosure | Hammond 1590BB |
 
 ## Schematic sheets
