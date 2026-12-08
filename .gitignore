@@ -1,0 +1,42 @@
+# KiCad backups and local history
+*-backups/
+.history/
+*.bak
+*.bak-*
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*~
+_autosave-*
+\#auto_saved_files#
+
+# KiCad per-user and cache files
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+*.kicad_sym-bak
+
+# Generated fabrication outputs (attach them to releases instead)
+hardware/production/
+hardware/gerbers/
+hardware/jlcpcb/
+*.zip
+*-drc.rpt
+*-erc.rpt
+*.rpt
+
+# Third-party 3D models without a redistribution licence (see hardware/3dmodels/README.md)
+hardware/3dmodels/*.step
+hardware/3dmodels/*.stp
+hardware/3dmodels/*.wrl
+
+# Tools
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
