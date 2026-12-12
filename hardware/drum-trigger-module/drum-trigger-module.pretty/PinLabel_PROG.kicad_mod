@@ -51,8 +51,8 @@
 	(attr board_only exclude_from_pos_files exclude_from_bom)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -4.38 -3.48)
-		(end -4.38 6.46)
+		(start -3.75 -3.48)
+		(end -3.75 6.46)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -61,8 +61,8 @@
 		(uuid "d9cd3737-a119-4922-a7ae-bfc5bd97eb20")
 	)
 	(fp_line
-		(start -4.38 -3.48)
-		(end 6.92 -3.48)
+		(start -3.75 -3.48)
+		(end 7.39 -3.48)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -71,8 +71,8 @@
 		(uuid "8984f0fb-0ba3-4938-be94-2ef1af395fcc")
 	)
 	(fp_line
-		(start -4.38 -1.68)
-		(end 6.92 -1.68)
+		(start -3.75 -1.68)
+		(end 7.39 -1.68)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -81,7 +81,7 @@
 		(uuid "98b1ddd1-6100-46e3-a49b-57bda727181a")
 	)
 	(fp_line
-		(start -4.38 -1.38)
+		(start -3.75 -1.38)
 		(end -1.52 -1.38)
 		(stroke
 			(width 0.15)
@@ -91,7 +91,7 @@
 		(uuid "d61ef1e1-fc2f-469d-b83c-454a26e0d90e")
 	)
 	(fp_line
-		(start -4.38 1.27)
+		(start -3.75 1.27)
 		(end -1.52 1.27)
 		(stroke
 			(width 0.15)
@@ -101,7 +101,7 @@
 		(uuid "07c9f717-2ee9-4f86-937f-b7dd804440fb")
 	)
 	(fp_line
-		(start -4.38 3.81)
+		(start -3.75 3.81)
 		(end -1.52 3.81)
 		(stroke
 			(width 0.15)
@@ -111,7 +111,7 @@
 		(uuid "f9fd18ab-9866-4478-82d4-8b7c3a95eb56")
 	)
 	(fp_line
-		(start -4.38 6.46)
+		(start -3.75 6.46)
 		(end -1.52 6.46)
 		(stroke
 			(width 0.15)
@@ -122,7 +122,7 @@
 	)
 	(fp_line
 		(start 4.059999 -1.38)
-		(end 6.92 -1.38)
+		(end 7.39 -1.38)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -132,7 +132,7 @@
 	)
 	(fp_line
 		(start 4.059999 1.27)
-		(end 6.92 1.27)
+		(end 7.39 1.27)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -142,7 +142,7 @@
 	)
 	(fp_line
 		(start 4.059999 3.81)
-		(end 6.92 3.81)
+		(end 7.39 3.81)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -152,7 +152,7 @@
 	)
 	(fp_line
 		(start 4.059999 6.46)
-		(end 6.92 6.46)
+		(end 7.39 6.46)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -161,8 +161,8 @@
 		(uuid "5f7d83b3-d171-42e2-8e59-372a9483ff31")
 	)
 	(fp_line
-		(start 6.92 -3.48)
-		(end 6.92 6.46)
+		(start 7.39 -3.48)
+		(end 7.39 6.46)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -171,7 +171,7 @@
 		(uuid "3ac5004d-fa8f-4e0f-91f9-1512bfd2af4c")
 	)
 	(fp_text user "EN"
-		(at -2.88 0 0)
+		(at -2.565 0.045 0)
 		(layer "F.SilkS")
 		(uuid "983d78d9-1342-4168-b9c1-46e04f653e5b")
 		(effects
@@ -182,7 +182,7 @@
 		)
 	)
 	(fp_text user "TX"
-		(at -2.88 2.54 0)
+		(at -2.541 2.585 0)
 		(layer "F.SilkS")
 		(uuid "e5089cf7-ffdb-428d-986e-e348e44b0c5b")
 		(effects
@@ -193,7 +193,7 @@
 		)
 	)
 	(fp_text user "RX"
-		(at -2.88 5.08 0)
+		(at -2.613 5.125 0)
 		(layer "F.SilkS")
 		(uuid "a5b41b01-c31b-42bb-b9e1-b0fe775ee49f")
 		(effects
@@ -204,7 +204,7 @@
 		)
 	)
 	(fp_text user "PROG"
-		(at 1.27 -2.58 0)
+		(at 1.796 -2.532 0)
 		(layer "F.SilkS")
 		(uuid "7e6ccec4-770e-4a70-bc6b-1c9d4ba8c14f")
 		(effects
@@ -216,7 +216,7 @@
 		)
 	)
 	(fp_text user "NC"
-		(at 5.42 0 0)
+		(at 5.631 0.045 0)
 		(layer "F.SilkS")
 		(uuid "4fc8291f-6c48-43c2-97a9-67334f3d4c9c")
 		(effects
@@ -227,7 +227,7 @@
 		)
 	)
 	(fp_text user "GND"
-		(at 5.42 2.54 0)
+		(at 5.655 2.585 0)
 		(layer "F.SilkS")
 		(uuid "e57326c0-8332-4b7c-9186-ac16bd8bd4d3")
 		(effects
@@ -238,7 +238,7 @@
 		)
 	)
 	(fp_text user "IO0"
-		(at 5.42 5.08 0)
+		(at 5.631 5.125 0)
 		(layer "F.SilkS")
 		(uuid "ebdc3d35-0ab8-4738-87e8-68650e0bb749")
 		(effects

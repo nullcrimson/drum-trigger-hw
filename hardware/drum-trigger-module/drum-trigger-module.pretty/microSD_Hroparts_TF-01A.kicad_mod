@@ -282,7 +282,7 @@
 		(layers "*.Cu" "*.Mask")
 		(uuid "2b142eee-c8be-449a-9ecf-0b07806312c0")
 	)
-	(model "${KIPRJMOD}/3dmodels/microSD_Hroparts_TF-01A.step"
+	(model "${KIPRJMOD}/../3dmodels/microSD_Hroparts_TF-01A.step"
 		(offset
 			(xyz 0 -5.23 0)
 		)

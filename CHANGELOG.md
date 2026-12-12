@@ -7,6 +7,19 @@ rev B (re-annotation); parts are named by function where the reference differs.
 
 Not yet ordered.
 
+### Box change: Hammond 1591XXGSBK (ABS, smooth walls)
+
+- Board outline 110.20 x 90.00 mm (KiCad X 94.90 to 205.10, Y 55.00 to 145.00), centred in the box (0.76 mm
+  to both long walls), corner notches r 4.12 mm around the four lid-screw bosses
+- Enclosure placeholder ENC1 is now the Hammond 1591XXGSBK (box, lid, lid screws); the drawing layer shows its
+  inner wall at board level and the four corner boss tubes
+- Whole layout moved 1.10 mm toward the USB-C wall (KiCad dY -1.10)
+- Jacks J2 / J3 moved to X 111.30 and J5 / J7 to X 188.70 (2.10 mm toward the end walls), soldered
+  with printed spacers between nut and wall; jack nets rerouted
+- Jack pin holes 1.5 mm (were 1.4), library footprints updated to match
+- Notch 5.56 x 0.95 mm in the USB-C edge (KiCad X 147.22 to 152.78) for the lid's friction tab; the lid stays stock
+- Jack labels IN 1 / IN 2 / OUT R moved 2.10 mm back toward the board centre, off TP6, TP10 and LBL2
+
 ### Fixes
 
 - 1/4" jacks rotated 180 degrees: pad names now match Neutrik ST-NMJ6HCD2 / ST-NMJ4HCD2 (rev A: no
@@ -39,6 +52,10 @@ Not yet ordered.
 - TPS65131 converter: three extra 100 nF decoupling capacitors (17 capacitors on its nets, rev A 14)
 - microSD supply discharge: R117 (10 k) from SD_VDD to GND, so a power cycle through Q2 resets the
   card
+- I2C expansion port J12 (JST SH 4-pin vertical, Qwiic pinout: GND, +3V3, SDA, SCL) for the display
+  and the encoder board: I2C_SDA on GPIO42, I2C_SCL on GPIO41, 4.7 k pull-ups R118 / R119, 100 nF C95 at
+  the connector, pin label LBL3; the MIDI labels moved to GPIO18 (MIDI_RX) and GPIO8 (MIDI_TX)
+- New KiCad project `hardware/encoder-board/`: the rotary encoder board behind the face, on the I2C port
 
 ### Layout
 

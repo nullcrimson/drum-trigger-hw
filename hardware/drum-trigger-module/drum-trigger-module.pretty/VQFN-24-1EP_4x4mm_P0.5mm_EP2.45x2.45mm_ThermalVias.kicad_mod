@@ -612,7 +612,7 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step"
+	(model "${KIPRJMOD}/../3dmodels/VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step"
 		(offset
 			(xyz 0 0.0004 0)
 		)

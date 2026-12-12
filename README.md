@@ -17,7 +17,7 @@ drum triggers in, sampled sound out, USB MIDI over USB-C, configured from a phon
 | Storage | 16 MB SPI NOR (sample cache), microSD (sample library) |
 | USB | USB-C device: power (5 V only), USB MIDI, firmware update |
 | Power | USB-C 5 V; +3V3 digital, +3.3VA for the DAC, +/-5VA for the analog front end (boost + inverter) |
-| PCB | 106 x 80 mm plus a 13.7 x 2.5 mm USB-C tab (106.05 x 82.55 mm overall), 4 layers (JLC04161H-7628, 1.6 mm), parts on top only |
+| PCB | 106 x 83.9 mm (106.05 x 83.95 mm with the edge line), USB-C receptacle in the box wall, 4 layers (JLC04161H-7628, 1.6 mm), parts on top only |
 | Enclosure | Hammond 1590BB |
 
 ## Schematic sheets
@@ -54,9 +54,12 @@ All layers with reference designators: [PDF](docs/pcb-layers.pdf).
 ## Repository layout
 
 ```
-hardware/                         KiCad project (open drum-trigger-module.kicad_pro)
-  drum-trigger-module.pretty/     project footprints
-  3dmodels/                       project 3D models (not committed, see 3dmodels/README.md)
+hardware/                         one folder per KiCad project
+  drum-trigger-module/            main board (open drum-trigger-module.kicad_pro)
+    drum-trigger-module.pretty/   project footprints (also used by the encoder board)
+  encoder-board/                  I2C encoder board behind the face (open encoder-board.kicad_pro)
+    encoder-board.pretty/         its own footprints
+  3dmodels/                       3D models shared by the projects (not committed, see 3dmodels/README.md)
 docs/
   images/                         renders, layer plots, schematic sheets
   schematic.pdf, pcb-layers.pdf
@@ -68,7 +71,7 @@ docs/
   are embedded in the schematic, footprints in the board.
 - **3D models:** download them into `hardware/3dmodels/` as listed in
   [hardware/3dmodels/README.md](hardware/3dmodels/README.md).
-- **Design rules:** `hardware/drum-trigger-module.kicad_dru` holds the custom rules (net classes,
+- **Design rules:** `hardware/drum-trigger-module/drum-trigger-module.kicad_dru` holds the custom rules (net classes,
   JLCPCB 4-layer limits).
 - **Images and PDFs in `docs/`** are plotted with `kicad-cli` from the project (layer plots with
   part values hidden on the fab layer, so only reference designators show).

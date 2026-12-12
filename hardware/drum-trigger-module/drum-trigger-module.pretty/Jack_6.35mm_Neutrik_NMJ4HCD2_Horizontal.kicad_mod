@@ -369,7 +369,7 @@
 	(pad "S" thru_hole circle
 		(at 12.7 0)
 		(size 3 3)
-		(drill 1.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "7de73fc5-6f80-4718-8684-6d14b437c64c")
@@ -377,7 +377,7 @@
 	(pad "SN" thru_hole circle
 		(at 12.7 16.23)
 		(size 3 3)
-		(drill 1.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "582d5007-c84b-4829-a980-a5d409993734")
@@ -385,7 +385,7 @@
 	(pad "T" thru_hole circle
 		(at 0 0)
 		(size 3 3)
-		(drill 1.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "98410a50-1bd8-4eaf-a7dd-8557015a2f14")
@@ -393,13 +393,13 @@
 	(pad "TN" thru_hole circle
 		(at 0 16.23)
 		(size 3 3)
-		(drill 1.4)
+		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "8df740c7-4efd-4a75-a579-f3c726d86dcf")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3dmodels/Jack_6.35mm_Neutrik_NMJ4HCD2_Horizontal.step"
+	(model "${KIPRJMOD}/../3dmodels/Jack_6.35mm_Neutrik_NMJ4HCD2_Horizontal.step"
 		(offset
 			(xyz 16.7 -8.115 0)
 		)

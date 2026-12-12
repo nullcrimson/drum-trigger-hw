@@ -1,7 +1,7 @@
 # 3D models
 
 The footprints in `../drum-trigger-module.pretty` load their 3D models from this folder
-(`${KIPRJMOD}/3dmodels/<file>.step`). The STEP files are third-party models without a clear
+(`${KIPRJMOD}/../3dmodels/<file>.step`, shared by every project under hardware/). The STEP files are third-party models without a clear
 redistribution licence, so they are **not committed** (see `.gitignore`). Download each one, save it
 here under the file name below, and the 3D viewer and renders work as in `docs/images`.
 
@@ -15,6 +15,7 @@ here under the file name below, and the 3D viewer and renders work as in `docs/i
 | `Jack_6.35mm_Neutrik_NMJ6HCD2_Horizontal.step` | Neutrik NMJ6HCD2 | neutrik.com product page (CAD download) |
 | `Jack_6.35mm_Neutrik_NMJ4HCD2_Horizontal.step` | Neutrik NMJ4HCD2 | neutrik.com product page (CAD download) |
 | `Enclosure_Hammond_1590BB.step` | Hammond 1590BB enclosure | hammfg.com 1590BB STEP, re-exported in FreeCAD with the board-relative transform baked in |
+| `Enclosure_Hammond_1591XXGSBK.step` | Hammond 1591XXGSBK enclosure (box, lid, lid screws) | hammfg.com 1591XXGSBK STEP as machined (mechanical/variants/plastic-1591xx-spacers out/assembly_W.step, Enclosure group), board-relative transform baked in (lid toward the PCB bottom, PCB top 7.6 mm below the rim) |
 
 The EasyEDA models can also be fetched with `easyeda2kicad --3d --lcsc_id=<LCSC number>`; rename the
 result to the file name above.

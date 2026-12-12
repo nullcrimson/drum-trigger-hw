@@ -1,0 +1,244 @@
+(footprint "PinLabel_PROG"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pin label for J3, SWIO programming (WCH-LinkE), silkscreen only; place on F and flip to B")
+	(property "Reference" "LBL**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "affab75e-2403-4a6f-85b2-a411a7b2e269")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "PinLabel_PROG"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e21b496-6779-4ca1-90d2-1e1dd42f28bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5027a996-03e0-4038-a2ea-9283bb75780e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14f15da0-18eb-4618-b7c2-341c15f0311c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 0)
+		(end 6.35 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4b761efd-8924-4d65-a8ba-1e4a3a563581")
+	)
+	(fp_line
+		(start 6.35 0)
+		(end 6.35 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "256c6854-6076-45f9-9ff7-1aa047f4b4cf")
+	)
+	(fp_line
+		(start 6.35 8.75)
+		(end 0 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "74b19c22-3d2a-49e6-bd2b-83513e0a83ba")
+	)
+	(fp_line
+		(start 0 8.75)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9527563e-a353-4726-b371-090164014c1c")
+	)
+	(fp_line
+		(start 0 1.75)
+		(end 6.35 1.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d73e1575-9616-4870-b3e4-9ec8c4b98cd8")
+	)
+	(fp_line
+		(start 0 3.5)
+		(end 6.35 3.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4f39e985-c7b1-4b01-bab3-9ec3d99fd41f")
+	)
+	(fp_line
+		(start 0 5.25)
+		(end 6.35 5.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d78a4017-a514-414f-bd22-1e75739ae88b")
+	)
+	(fp_line
+		(start 0 7)
+		(end 6.35 7)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "243158fd-0b85-4a2f-b091-f9e9a40c1b31")
+	)
+	(fp_line
+		(start 1.5 1.75)
+		(end 1.5 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5c5a35e0-a356-4039-ba5c-35f24c51a71a")
+	)
+	(fp_text user "PROG"
+		(at 3.175 0.875 0)
+		(layer "F.SilkS")
+		(uuid "ad352228-661c-4796-aba1-f72c78bf0db6")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at 0.75 2.625 0)
+		(layer "F.SilkS")
+		(uuid "1820f9ec-798d-4204-a814-a6ee852786e9")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 3.925 2.625 0)
+		(layer "F.SilkS")
+		(uuid "7bd1deda-dde8-43e4-bbf1-d0212965c713")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "2"
+		(at 0.75 4.375 0)
+		(layer "F.SilkS")
+		(uuid "b5553cf8-dc69-451d-aa40-f3a636958394")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3V3"
+		(at 3.925 4.375 0)
+		(layer "F.SilkS")
+		(uuid "8d610cc9-3f12-4cc5-8f6d-22dac8eca775")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3"
+		(at 0.75 6.125 0)
+		(layer "F.SilkS")
+		(uuid "5c2e5cbb-49e3-4697-934a-1f7de10c1ffa")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SWIO"
+		(at 3.925 6.125 0)
+		(layer "F.SilkS")
+		(uuid "26f1f5fa-a820-4a79-8fc5-e8619557f386")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "4"
+		(at 0.75 7.875 0)
+		(layer "F.SilkS")
+		(uuid "51aa9889-7fb3-4965-9a60-4f51fe93fde6")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "NC"
+		(at 3.925 7.875 0)
+		(layer "F.SilkS")
+		(uuid "539cfb16-ceac-4aee-952c-df820deedc59")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

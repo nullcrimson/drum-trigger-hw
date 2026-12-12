@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MCU_WCH_RiscV")(type "KiCad")(uri "${KICAD10_SYMBOL_DIR}/MCU_WCH_RiscV.kicad_sym")(options "")(descr "KiCad library (not in the global table on this machine)"))
+)

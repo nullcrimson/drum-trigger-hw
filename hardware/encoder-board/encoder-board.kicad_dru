@@ -1,0 +1,23 @@
+(version 1)
+
+# Same JLCPCB rules as the main board (drum-trigger-module.kicad_dru); rules for nets and parts
+# that exist only on the main board (VBUS, U5) are left out.
+# Values and sources: drum-trigger-module docs/3-hardware/manufacturing/jlcpcb-capabilities.md
+
+(rule "JLC assembly: SMD parts >= 2.5 mm from board edge (connectors and test points excepted)"
+  (constraint edge_clearance (min 2.5mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && !A.memberOfFootprint('J*') && !A.memberOfFootprint('TP*')"))
+
+# Zone connections (apply to every zone, existing and future). Zone clearance itself is a zone
+# property: the project default for new zones is 0.2 mm (Board Setup > Defaults > Zones).
+(rule "Zones: thermal reliefs on SMD pads sized for 0402 / SOIC pads"
+  (constraint thermal_relief_gap (min 0.25mm))
+  (constraint thermal_spoke_width (min 0.25mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'SMD'"))
+
+# +3V3 on PWR (In2, 0.5 oz inner copper), as on the main board: the router defaults to 1.0 mm on the
+# inner layer; short taps may be narrowed to 0.3 mm. Outer layers use the Supply class (0.4 mm).
+(rule "+3V3 on PWR (In2): 1.0 mm default, 0.3 mm taps allowed"
+  (layer In2.Cu)
+  (constraint track_width (min 0.3mm) (opt 1.0mm))
+  (condition "A.NetName == '+3V3'"))

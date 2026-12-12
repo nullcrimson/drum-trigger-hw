@@ -1,0 +1,244 @@
+(footprint "PinLabel_I2C_IN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Pin label for J1, I2C input (Qwiic order), silkscreen only; place on F and flip to B")
+	(property "Reference" "LBL**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f987f410-9e94-4d6d-b089-bf32ff4376d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "PinLabel_I2C_IN"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27f65872-df58-494d-8a47-508067078a14")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1c22312-6a68-4eb8-b82a-4429eb391f44")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f2f2791b-8e19-4183-8305-d2d0fd87c930")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 0)
+		(end 6.7 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "56e04fa0-7a26-4a06-b05d-9f0922964d72")
+	)
+	(fp_line
+		(start 6.7 0)
+		(end 6.7 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7b4163af-2490-4828-ba99-12803a1b1b5a")
+	)
+	(fp_line
+		(start 6.7 8.75)
+		(end 0 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3774c19b-3510-4e1e-9bea-6c33514f6ce8")
+	)
+	(fp_line
+		(start 0 8.75)
+		(end 0 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dcb1c269-b5cf-4611-b913-89936ed328a9")
+	)
+	(fp_line
+		(start 0 1.75)
+		(end 6.7 1.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "54b176c7-3471-48a9-8d16-8ef232bfc4e8")
+	)
+	(fp_line
+		(start 0 3.5)
+		(end 6.7 3.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f8e88a27-a8a4-49b8-a2a5-06a154e76196")
+	)
+	(fp_line
+		(start 0 5.25)
+		(end 6.7 5.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "593eba47-f326-43fe-ba2a-888974b39dbd")
+	)
+	(fp_line
+		(start 0 7)
+		(end 6.7 7)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0338c775-64ce-4399-a497-76d5a70691f7")
+	)
+	(fp_line
+		(start 1.5 1.75)
+		(end 1.5 8.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "948ad000-2acd-4803-b632-a007862adc92")
+	)
+	(fp_text user "I2C IN"
+		(at 3.35 0.875 0)
+		(layer "F.SilkS")
+		(uuid "def674a2-7280-4245-a704-a3c398e7327e")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at 0.75 2.625 0)
+		(layer "F.SilkS")
+		(uuid "511f2239-8057-4283-b7d7-0afc58baea6b")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "GND"
+		(at 4.1 2.625 0)
+		(layer "F.SilkS")
+		(uuid "049dbbd4-2726-4147-8a9f-8e91eb858da5")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "2"
+		(at 0.75 4.375 0)
+		(layer "F.SilkS")
+		(uuid "2d660db7-f591-4c27-9dd8-0a883262cd0f")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3V3"
+		(at 4.1 4.375 0)
+		(layer "F.SilkS")
+		(uuid "499243f2-3e2e-49aa-a8ec-db0eab04b849")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "3"
+		(at 0.75 6.125 0)
+		(layer "F.SilkS")
+		(uuid "100b8e5d-d03d-4b7a-9e5b-c2b3a104e20c")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SDA"
+		(at 4.1 6.125 0)
+		(layer "F.SilkS")
+		(uuid "0e14feb6-ec27-42a7-a9c6-cd8b49b58f60")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "4"
+		(at 0.75 7.875 0)
+		(layer "F.SilkS")
+		(uuid "8ec5e70c-aa88-46e2-a152-1b2bc33861b0")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SCL"
+		(at 4.1 7.875 0)
+		(layer "F.SilkS")
+		(uuid "dfbb2457-a883-492b-8e1c-d6af2c2eb39d")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)

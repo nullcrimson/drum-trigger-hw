@@ -17,9 +17,9 @@ fp-info-cache
 *.kicad_sym-bak
 
 # Generated fabrication outputs (attach them to releases instead)
-hardware/production/
-hardware/gerbers/
-hardware/jlcpcb/
+hardware/*/production/
+hardware/*/gerbers/
+hardware/*/jlcpcb/
 *.zip
 *-drc.rpt
 *-erc.rpt
